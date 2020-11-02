@@ -17,11 +17,11 @@
 `kubectl run nginx --image nginx`
 ### get pods kubectl get pods`
 ### Yaml in Kubernetes
-> apiVersion:
-> kind:
-> metadata:
-> spec:
-***
+`apiVersion:`
+`kind:`
+`metadata:`
+`spec:`
+
 
 
 
