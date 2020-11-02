@@ -5,7 +5,7 @@
 ### run helper
 `docker run helper`
 
-## KEBERNETES
+## KUBERNETES
 ### hello
 `kubectl run hello-minikube`
 ### cluster-info
