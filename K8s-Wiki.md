@@ -17,13 +17,27 @@
 `kubectl run nginx --image nginx`
 ### get pods kubectl get pods`
 ### Yaml in Kubernetes
-`apiVersion:`
-`kind:`
-`metadata:`
-`spec:`
-
-
-
+```
+Kind       Version
+POD:       v1
+Service:   V1
+ReplicaSet:apps/v1
+Deployment:apps/v1
+```
+* Yaml
+```
+apiVersion:v1
+kind:Pod
+metadata:
+ name: myapp-pod
+ labels:
+   app: myapp
+   type: front-end
+spec:
+  containers:
+    - name: nginx-controller
+      image: nginx
+```
 
 # Configuration K8s
 
