@@ -1,6 +1,7 @@
 # Commands
 `kubectl run hello-minikube`
-
+`kubectl cluster-info`
+`kubectl get nodes`
 
 # Configuration K8s
 
