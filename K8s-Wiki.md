@@ -17,14 +17,16 @@
 `kubectl run nginx --image nginx`
 ### get pods kubectl get pods`
 ### Yaml in Kubernetes
-> `apiVersion:
-   kind:
-   metadata:
+``apiVersion:`
+ `kind:`
+ `metadata:`
+`
+***
 
    spec:`
 ***
 
-***
+
 
 # Configuration K8s
 
@@ -36,14 +38,3 @@
 
 ## Service Account
 
-
-
-***
-> 
-***
-> 
-***
-> 
-***
-> 
-***
