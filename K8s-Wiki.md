@@ -41,9 +41,9 @@ spec:
 ```
 * Kubectl create
 `kubectl create -f pod-definition.yaml`
-* kubectl describe
+* kubectl to get list of pods
 `kubectl get pods`
-* Kubectl information
+* Kubectl information about pod
 `kubectl describe pod myapp-pod`
 # Configuration K8s
 
