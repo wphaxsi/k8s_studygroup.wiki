@@ -1,3 +1,7 @@
+# Commands
+`kubectl run hello-minikube`
+
+
 # Configuration K8s
 
 ***
