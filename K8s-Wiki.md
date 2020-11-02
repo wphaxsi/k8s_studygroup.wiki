@@ -39,14 +39,17 @@ spec:
     - name: nginx-controller
       image: nginx
 ```
-
+* Kubectl create
+`kubectl create -f pod-definition.yaml`
+* kubectl describe
+`kubectl get pods`
+* Kubectl information
+`kubectl describe pod myapp-pod`
 # Configuration K8s
 
-***
 
  `kubectl get deployments name_deploy -o yaml > the_new_yaml`
 
-***
 
 ## Service Account
 
