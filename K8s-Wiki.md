@@ -15,7 +15,7 @@
 
 ### kubectl
 `kubectl run nginx --image nginx`
-### get pods kubectl get pods`
+### get pods `kubectl get pods`
 ### Yaml in Kubernetes
 ```
 Kind       Version
