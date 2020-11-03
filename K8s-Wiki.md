@@ -53,5 +53,12 @@ spec:
  `kubectl get deployments name_deploy -o yaml > the_new_yaml`
 
 
+***
+
+`kubectl get pod <pod name> -o yaml > pod-definition.yaml`
+
+***
+kubectl edit pod <pod_name>
+
 ## Service Account
 
