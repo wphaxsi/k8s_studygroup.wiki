@@ -45,6 +45,8 @@ spec:
 `kubectl get pods`
 * Kubectl information about pod
 `kubectl describe pod myapp-pod`
+* Kubectl edit pod*
+`kubectl edit pod namepod`
 # Configuration K8s
 
 
