@@ -61,6 +61,55 @@ spec:
 kubectl edit pod <pod_name>
 
 ***
+** ReplicaSet | ReplicationController
+They are the same Replicaset is a new way to control replications
+### ReplicationController
+``` 
+apiVersion: v1
+kind: ReplicationController
+metadata:
+ name: myapp-rc
+ labels:
+     app: myapp
+     type: front-end
+spec:
+  template:
+    metadata:
+     name: myapp-pod
+     labels:
+        app: myapp
+        type: front-end
+    spec:
+      containers:
+      - name: nginx-container
+        image: nginx
+replicas: 3
+
+``` 
+
+### Replicaset
+```
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+ name: myapp-replicaset
+ labels:
+     app: myapp
+     type: front-end
+spec:
+  template:
+    metadata:
+     name: myapp-pod
+     labels:
+        app: myapp
+        type: front-end
+    spec:
+      containers:
+      - name: nginx-container
+        image: nginx
+replicas: 3
+
+```
 
 ## Service Account
 
