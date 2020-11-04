@@ -108,7 +108,7 @@ spec:
       - name: nginx-container
         image: nginx
 replicas: 3
-
+selector: 
 ```
 
 ## Service Account
